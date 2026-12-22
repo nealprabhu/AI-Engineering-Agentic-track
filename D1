@@ -1,0 +1,15 @@
+Git hub : https://github.com/ed-donner/agents
+Resources : https://edwarddonner.com/2025/04/21/the-complete-agentic-ai-engineering-course/
+
+INSTALLATION:
+Download and install cursor
+clone the proj
+
+Install extension
+python (curser and ms)
+jupyter(ms)
+
+Install UV (from website)
+uv --version
+inside project (agent)
+uv sync
